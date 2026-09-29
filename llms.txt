@@ -1,0 +1,19 @@
+# legal-backlog-digest-pdf
+
+> Batch legal records overnight and render their deadline follow-up digest as a PDF.
+
+## What this repository proves
+
+User outcome: A typed legal intake workflow that turns batch summaries into a deadline-aware PDF digest.
+Use case: legal batch digest
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `BASE_URL = "https://api.infrai.cc/v1"`
+
+Infrai capabilities used: ai.batch.submit, ai.batch.results, pdf.generate
+Runnable entry points: see README.md
+Verification sources: `test_legal_digest.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
